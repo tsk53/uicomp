@@ -9,6 +9,9 @@
     :key="color"
     variant="outline"
     :color="color"
+    :class="{
+      'acv-bg-surface-fixed-primary pa-8': color === BASE_COLORS.inverted,
+    }"
   >
     <span>{{ color }}</span>
   </card>
