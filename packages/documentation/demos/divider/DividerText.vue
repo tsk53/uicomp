@@ -1,13 +1,19 @@
+<script setup>
+  import AcvDivider from '@/components/divider/divider.vue';
+</script>
+
 <template>
   <p>Some content to fill</p>
-  <Divider> I'm Divider </Divider>
+
+  <AcvDivider> I'm Divider </AcvDivider>
   <p>Some content to fill</p>
-  <Divider text-position="left">
+  <AcvDivider text-position="left">
     I'm on the left
-  </Divider>
+  </AcvDivider>
   <p>Some content to fill</p>
-  <Divider text-position="right">
+  <AcvDivider text-position="right">
     I'm on the right
-  </Divider>
+  </AcvDivider>
+
   <p>Some content to fill</p>
 </template>
