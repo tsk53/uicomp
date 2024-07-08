@@ -1,7 +1,7 @@
 <script setup>
-  import { Link } from '@acronis-platform/ui-component-library';
+  import AcvLink from '@/components/link/link.vue';
 </script>
 
 <template>
-  <Link>This is link</Link>
+  <AcvLink>This is link</AcvLink>
 </template>
