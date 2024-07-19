@@ -12,7 +12,7 @@ Standard screens to show while waiting for items to load
 <EmptyWithIconTitleContentButton />
 
 ::: details Source code
-<<< @/demos/empty-screen/EmptyWithIconTitleContentButton.vue
+<<< @/demos/empty/EmptyWithIconTitleContentButton.vue
 :::
 
 ## Icon, title, content, button, link
@@ -20,7 +20,7 @@ Standard screens to show while waiting for items to load
 <EmptyIconTitleContentButtonLink />
 
 ::: details Source code
-<<< @/demos/empty-screen/IconTitleContentButtonLink.vue
+<<< @/demos/empty/EmptyIconTitleContentButtonLink.vue
 :::
 
 ## Icon, title, content, link
@@ -28,7 +28,7 @@ Standard screens to show while waiting for items to load
 <EmptyIconTitleContentLink />
 
 ::: details Source code
-<<< @/demos/empty-screen/IconTitleContentLink.vue
+<<< @/demos/empty/EmptyIconTitleContentLink.vue
 :::
 
 ## Icon, title, content
@@ -36,7 +36,7 @@ Standard screens to show while waiting for items to load
 <EmptyIconTitleContent />
 
 ::: details Source code
-<<< @/demos/empty-screen/IconTitleContent.vue
+<<< @/demos/empty/EmptyIconTitleContent.vue
 :::
 
 ## Icon, description
@@ -44,7 +44,7 @@ Standard screens to show while waiting for items to load
 <EmptyIconDescription />
 
 ::: details Source code
-<<< @/demos/empty-screen/IconDescription.vue
+<<< @/demos/empty/EmptyIconDescription.vue
 :::
 
 ## Icon, description, link
@@ -52,7 +52,7 @@ Standard screens to show while waiting for items to load
 <EmptyIconDescriptionLink />
 
 ::: details Source code
-<<< @/demos/empty-screen/IconDescriptionLink.vue
+<<< @/demos/empty/EmptyIconDescriptionLink.vue
 :::
 
 ## Loading component, description
@@ -60,5 +60,5 @@ Standard screens to show while waiting for items to load
 <EmptyLoadingComponentDescription />
 
 ::: details Source code
-<<< @/demos/empty-screen/LoadingComponentDescription.vue
+<<< @/demos/empty/EmptyLoadingComponentDescription.vue
 :::

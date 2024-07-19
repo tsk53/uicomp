@@ -1,18 +1,11 @@
----
-title: Line Chart
-lang: en-US
----
-
-# Line Chart
-
-#### Displays values in a line
+Displays values in a line
 
 ## Basic usage
 
 <LineChartBasic />
 
 ::: details Source code
-<<< @/demos/line-chart/Basic.vue
+<<< @/demos/line-chart/LineChartBasic.vue
 :::
 
 ## Anomalies
@@ -20,7 +13,7 @@ lang: en-US
 <LineChartAnomalies />
 
 ::: details Source code
-<<< @/demos/line-chart/Anomalies.vue
+<<< @/demos/line-chart/LineChartAnomalies.vue
 :::
 
 ## Corner Cases

@@ -1,10 +1,3 @@
----
-title: Widget Wrapper
-lang: en-US
----
-
-# Widget Wrapper
-
 Provides a consistent look for widgets
 
 ## Basic usage
@@ -12,7 +5,7 @@ Provides a consistent look for widgets
 <WidgetWrapperBasic />
 
 ::: details Source code
-<<< @/demos/widget-wrapper/Basic.vue
+<<< @/demos/widget-wrapper/WidgetWrapperBasic.vue
 :::
 
 ## Dynamic Positioning
@@ -20,7 +13,7 @@ Provides a consistent look for widgets
 <WidgetWrapperDynamicPositioning />
 
 ::: details Source code
-<<< @/demos/widget-wrapper/DynamicPositioning.vue
+<<< @/demos/widget-wrapper/WidgetWrapperDynamicPositioning.vue
 :::
 
 ## Basic usage

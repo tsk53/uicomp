@@ -1,10 +1,3 @@
----
-title: Pie Chart
-lang: en-US
----
-
-# Pie Chart
-
 Displays values in a pie
 
 ## Basic usage
@@ -12,7 +5,7 @@ Displays values in a pie
 <PieChartBasic />
 
 ::: details Source code
-<<< @/demos/pie-chart/Basic.vue
+<<< @/demos/pie-chart/PieChartBasic.vue
 :::
 
 ## Dynamic Loading
@@ -20,7 +13,7 @@ Displays values in a pie
 <PieChartDynamicLoading />
 
 ::: details Source code
-<<< @/demos/pie-chart/DynamicLoading.vue
+<<< @/demos/pie-chart/PieChartDynamicLoading.vue
 :::
 
 ## Example (1)
@@ -28,7 +21,7 @@ Displays values in a pie
 <PieChartExampleOne />
 
 ::: details Source code
-<<< @/demos/pie-chart/ExampleOne.vue
+<<< @/demos/pie-chart/PieChartExampleOne.vue
 :::
 
 ## Example (2)
@@ -36,7 +29,7 @@ Displays values in a pie
 <PieChartExampleTwo />
 
 ::: details Source code
-<<< @/demos/pie-chart/ExampleTwo.vue
+<<< @/demos/pie-chart/PieChartExampleTwo.vue
 :::
 
 ## Example (3)
@@ -44,7 +37,7 @@ Displays values in a pie
 <PieChartExampleThree />
 
 ::: details Source code
-<<< @/demos/pie-chart/ExampleThree.vue
+<<< @/demos/pie-chart/PieChartExampleThree.vue
 :::
 
 ## Attributes
