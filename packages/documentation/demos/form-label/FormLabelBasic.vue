@@ -7,7 +7,10 @@
 </script>
 
 <template>
-  <FormLabel label="Test label">
+  <FormLabel
+    label="Test label"
+    placement="top"
+  >
     <AcvSelect
       :options="options"
       :value="value"
