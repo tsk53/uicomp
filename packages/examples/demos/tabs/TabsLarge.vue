@@ -1,32 +1,34 @@
 <script setup>
+  import AcvTabPane from '@/components/tab-pane/tab-pane.vue';
   import AcvTabs from '@/components/tabs/tabs.vue';
+
   import { ref } from 'vue';
 
-  const tabs = [
-    'Left',
-    'Middle',
-    'Right'
-  ];
-  const activeTab = ref('Middle');
+  const large = ref('left');
 </script>
 
 <template>
   <AcvTabs
-    v-model="activeTab"
-    :tabs="tabs"
-    size="large"
+    v-model="large"
+    large
   >
-    <template #tab-Left>
-      Label template
-    </template>
-    <template #Left>
-      Left content
-    </template>
-    <template #Middle>
-      Middle content
-    </template>
-    <template #Right>
-      Right content
-    </template>
+    <AcvTabPane
+      label="Left"
+      name="left"
+    >
+      <span class="el-text el-text--body-32 mx-24">Left</span>
+    </AcvTabPane>
+    <AcvTabPane
+      label="Middle"
+      name="middle"
+    >
+      <span class="el-text el-text--body-32 mx-24">Middle</span>
+    </AcvTabPane>
+    <AcvTabPane
+      label="Right"
+      name="right"
+    >
+      <span class="el-text el-text--body-32 mx-24">Right</span>
+    </AcvTabPane>
   </AcvTabs>
 </template>
